@@ -78,3 +78,19 @@ Use each product’s README for prerequisites, run commands, customization, test
 ## Publish
 
 The public website is served by GitHub Pages from this repository. In your fork, configure Pages for your chosen branch and hosting method, replace personal and absolute links, and verify the section pages and downloads. Project repositories use `/repository-name/` in their Pages address; keep local links relative.
+
+
+## AI product builder — selected evidence
+
+| Product | Product management competency | Evidence and maturity |
+| --- | --- | --- |
+| AI Content Quality Lab | Rubric, evaluations, review routing and regression | [Offline lab and run guide](labs/content-quality-lab/README.md) and [V1–V6 reference kit](products/ai-content-quality-lab/README.md); synthetic fixtures |
+| Baseframe TPM Workspace | Evidence-linked delivery decisions and capacity | [CLI, fixtures and reports](https://github.com/sharmiladas/baseframe-tpm-workspace) |
+| Knowledge Studio | Provenance, knowledge modeling and discovery | [Public overview](products/baseframe-knowledge-studio.html); private source |
+| Baseframe TPM Agent | Product brief, MVP boundaries and acceptance criteria | [Brief](labs/tpm-agent-kit/docs/PRODUCT-BRIEF.md) and [run guide](products/baseframe-tpm-agent/README.md) |
+| Forma | Rules-based personalization | [Product guide](products/forma.html); browser-local app |
+| Baseframe advisory | Customer discovery, pilot decision and strategy | [Strategy page source](https://github.com/sharmiladas/the-baseframe/blob/main/product-strategy.html); static advisory site |
+
+These independent portfolio projects do not establish production customer adoption or measured business outcomes. For each project, inspect the documented problem, architecture choices, runnable example, proposed metrics, and limitations.
+
+[GitHub profile](https://github.com/sharmiladas) · [Product portfolio](https://sharmiladas.github.io/products.html)
